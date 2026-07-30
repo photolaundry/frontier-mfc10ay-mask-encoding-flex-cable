@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Custom FPC Library") (type "KiCad") (uri "${KIPRJMOD}/Custom FPC Library.pretty") (options "") (descr ""))
+)
